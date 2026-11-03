@@ -1,0 +1,17 @@
+/* Share Card Styles */
+
+.share-canvas {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    pointer-events: none;
+}
+
+.share-btn {
+    background: linear-gradient(135deg, #4A90D9, #5BC49E) !important;
+    font-weight: 700 !important;
+}
+
+.share-btn:active {
+    transform: scale(0.96);
+}

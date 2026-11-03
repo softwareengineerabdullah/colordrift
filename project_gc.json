@@ -1,0 +1,496 @@
+{
+    "classes": {},
+    "objectVersion": "60",
+    "archiveVersion": "1",
+    "objects": {
+        "4D22ABE92AF431CB00220026": {
+            "isa": "PBXBuildFile",
+            "productRef": "4D22ABE82AF431CB00220026"
+        },
+        "E61F8ADE2FA87ECA0059D152": {
+            "path": "TikTokBusinessSDK.xcframework",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "wrapper.xcframework",
+            "sourceTree": "<group>"
+        },
+        "504EC3071FED79650016851F": {
+            "path": "AppDelegate.swift",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "sourcecode.swift",
+            "sourceTree": "<group>"
+        },
+        "E61F3D872FA87EC50059D152": {
+            "isa": "PBXGroup",
+            "name": "Frameworks",
+            "children": [],
+            "sourceTree": "<group>"
+        },
+        "2FAD9762203C412B000D30F8": {
+            "path": "config.xml",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "text.xml",
+            "sourceTree": "<group>"
+        },
+        "504EC3181FED79650016851F": {
+            "isa": "XCBuildConfiguration",
+            "buildSettings": {
+                "LD_RUNPATH_SEARCH_PATHS": [
+                    "$(inherited)",
+                    "@executable_path/Frameworks"
+                ],
+                "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "",
+                "DEVELOPMENT_TEAM": "8HU65S4CXN",
+                "SWIFT_VERSION": "5.0",
+                "MARKETING_VERSION": "1.0",
+                "INFOPLIST_FILE": "App/Info.plist",
+                "TARGETED_DEVICE_FAMILY": "1,2",
+                "CODE_SIGN_STYLE": "Automatic",
+                "PRODUCT_NAME": "$(TARGET_NAME)",
+                "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+                "OTHER_LDFLAGS": [
+                    "-ObjC",
+                    "-lc++"
+                ],
+                "IPHONEOS_DEPLOYMENT_TARGET": "15.0",
+                "PRODUCT_BUNDLE_IDENTIFIER": "com.tolakstudio.colordrift",
+                "CURRENT_PROJECT_VERSION": "1"
+            },
+            "name": "Release"
+        },
+        "504EC3051FED79650016851F": {
+            "isa": "PBXGroup",
+            "name": "Products",
+            "children": [
+                "504EC3041FED79650016851F"
+            ],
+            "sourceTree": "<group>"
+        },
+        "504EC3161FED79650016851F": {
+            "isa": "XCConfigurationList",
+            "defaultConfigurationIsVisible": "0",
+            "defaultConfigurationName": "Release",
+            "buildConfigurations": [
+                "504EC3171FED79650016851F",
+                "504EC3181FED79650016851F"
+            ]
+        },
+        "504EC3031FED79650016851F": {
+            "buildConfigurationList": "504EC3161FED79650016851F",
+            "productReference": "504EC3041FED79650016851F",
+            "productType": "com.apple.product-type.application",
+            "packageProductDependencies": [
+                "4D22ABE82AF431CB00220026"
+            ],
+            "productName": "App",
+            "isa": "PBXNativeTarget",
+            "buildPhases": [
+                "504EC3001FED79650016851F",
+                "504EC3011FED79650016851F",
+                "504EC3021FED79650016851F",
+                "E61F77A02FA87F110059D152"
+            ],
+            "dependencies": [],
+            "name": "App",
+            "buildRules": []
+        },
+        "4D22ABE82AF431CB00220026": {
+            "isa": "XCSwiftPackageProductDependency",
+            "package": "D4C12C0A2AAA248700AAC8A2",
+            "productName": "CapApp-SPM"
+        },
+        "2FAD9763203C412B000D30F8": {
+            "isa": "PBXBuildFile",
+            "fileRef": "2FAD9762203C412B000D30F8"
+        },
+        "504EC3141FED79650016851F": {
+            "baseConfigurationReference": "958DCC722DB07C7200EA8C5F",
+            "isa": "XCBuildConfiguration",
+            "buildSettings": {
+                "CLANG_WARN_UNGUARDED_AVAILABILITY": "YES_AGGRESSIVE",
+                "CLANG_WARN_SUSPICIOUS_MOVE": "YES",
+                "CLANG_ENABLE_OBJC_ARC": "YES",
+                "CLANG_WARN_DIRECT_OBJC_ISA_USAGE": "YES_ERROR",
+                "CLANG_CXX_LIBRARY": "libc++",
+                "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
+                "GCC_WARN_UNDECLARED_SELECTOR": "YES",
+                "IPHONEOS_DEPLOYMENT_TARGET": "15.0",
+                "CLANG_WARN_INFINITE_RECURSION": "YES",
+                "CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION": "YES_AGGRESSIVE",
+                "SDKROOT": "iphoneos",
+                "CLANG_CXX_LANGUAGE_STANDARD": "gnu++14",
+                "CODE_SIGN_IDENTITY": "iPhone Developer",
+                "CLANG_WARN_BOOL_CONVERSION": "YES",
+                "CLANG_WARN_UNREACHABLE_CODE": "YES",
+                "ENABLE_TESTABILITY": "YES",
+                "ENABLE_STRICT_OBJC_MSGSEND": "YES",
+                "CLANG_ANALYZER_NONNULL": "YES",
+                "CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING": "YES",
+                "CLANG_WARN_STRICT_PROTOTYPES": "YES",
+                "CLANG_WARN_ENUM_CONVERSION": "YES",
+                "GCC_PREPROCESSOR_DEFINITIONS": [
+                    "DEBUG=1",
+                    "$(inherited)"
+                ],
+                "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
+                "CLANG_WARN_EMPTY_BODY": "YES",
+                "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
+                "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
+                "GCC_DYNAMIC_NO_PIC": "NO",
+                "CLANG_WARN_COMMA": "YES",
+                "GCC_C_LANGUAGE_STANDARD": "gnu11",
+                "GCC_WARN_UNUSED_VARIABLE": "YES",
+                "CLANG_WARN_RANGE_LOOP_ANALYSIS": "YES",
+                "CLANG_ENABLE_MODULES": "YES",
+                "CLANG_WARN_INT_CONVERSION": "YES",
+                "ALWAYS_SEARCH_USER_PATHS": "NO",
+                "CLANG_WARN_OBJC_ROOT_CLASS": "YES_ERROR",
+                "GCC_NO_COMMON_BLOCKS": "YES",
+                "COPY_PHASE_STRIP": "NO",
+                "CLANG_WARN_CONSTANT_CONVERSION": "YES",
+                "GCC_OPTIMIZATION_LEVEL": "0",
+                "MTL_ENABLE_DEBUG_INFO": "YES",
+                "SWIFT_OPTIMIZATION_LEVEL": "-Onone",
+                "ONLY_ACTIVE_ARCH": "YES",
+                "CLANG_WARN_NON_LITERAL_NULL_CONVERSION": "YES",
+                "GCC_WARN_UNUSED_FUNCTION": "YES",
+                "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "DEBUG",
+                "CLANG_WARN_OBJC_LITERAL_CONVERSION": "YES",
+                "DEBUG_INFORMATION_FORMAT": "dwarf",
+                "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES"
+            },
+            "name": "Debug"
+        },
+        "504EC3011FED79650016851F": {
+            "isa": "PBXFrameworksBuildPhase",
+            "buildActionMask": "2147483647",
+            "files": [
+                "E61F779E2FA87F110059D152",
+                "4D22ABE92AF431CB00220026"
+            ],
+            "runOnlyForDeploymentPostprocessing": "0"
+        },
+        "50379B222058CBB4000EE86E": {
+            "path": "capacitor.config.json",
+            "isa": "PBXFileReference",
+            "sourceTree": "<group>",
+            "fileEncoding": "4",
+            "lastKnownFileType": "text.json"
+        },
+        "504EC3171FED79650016851F": {
+            "baseConfigurationReference": "958DCC722DB07C7200EA8C5F",
+            "isa": "XCBuildConfiguration",
+            "buildSettings": {
+                "LD_RUNPATH_SEARCH_PATHS": [
+                    "$(inherited)",
+                    "@executable_path/Frameworks"
+                ],
+                "CURRENT_PROJECT_VERSION": "1",
+                "DEVELOPMENT_TEAM": "8HU65S4CXN",
+                "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "DEBUG",
+                "MARKETING_VERSION": "1.0",
+                "INFOPLIST_FILE": "App/Info.plist",
+                "SWIFT_VERSION": "5.0",
+                "TARGETED_DEVICE_FAMILY": "1,2",
+                "OTHER_SWIFT_FLAGS": "$(inherited) \"-D\" \"COCOAPODS\" \"-DDEBUG\"",
+                "PRODUCT_NAME": "$(TARGET_NAME)",
+                "CODE_SIGN_STYLE": "Automatic",
+                "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+                "IPHONEOS_DEPLOYMENT_TARGET": "15.0",
+                "OTHER_LDFLAGS": [
+                    "-ObjC",
+                    "-lc++"
+                ],
+                "PRODUCT_BUNDLE_IDENTIFIER": "com.tolakstudio.colordrift"
+            },
+            "name": "Debug"
+        },
+        "504EC3151FED79650016851F": {
+            "isa": "XCBuildConfiguration",
+            "buildSettings": {
+                "CLANG_WARN_UNGUARDED_AVAILABILITY": "YES_AGGRESSIVE",
+                "CLANG_WARN_SUSPICIOUS_MOVE": "YES",
+                "CLANG_ENABLE_OBJC_ARC": "YES",
+                "CLANG_WARN_DIRECT_OBJC_ISA_USAGE": "YES_ERROR",
+                "CLANG_CXX_LIBRARY": "libc++",
+                "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
+                "ENABLE_NS_ASSERTIONS": "NO",
+                "GCC_WARN_UNDECLARED_SELECTOR": "YES",
+                "CLANG_WARN_INFINITE_RECURSION": "YES",
+                "IPHONEOS_DEPLOYMENT_TARGET": "15.0",
+                "SWIFT_COMPILATION_MODE": "wholemodule",
+                "CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION": "YES_AGGRESSIVE",
+                "SDKROOT": "iphoneos",
+                "CLANG_CXX_LANGUAGE_STANDARD": "gnu++14",
+                "CODE_SIGN_IDENTITY": "iPhone Developer",
+                "CLANG_WARN_BOOL_CONVERSION": "YES",
+                "CLANG_WARN_UNREACHABLE_CODE": "YES",
+                "ENABLE_STRICT_OBJC_MSGSEND": "YES",
+                "CLANG_ANALYZER_NONNULL": "YES",
+                "CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING": "YES",
+                "CLANG_WARN_STRICT_PROTOTYPES": "YES",
+                "CLANG_WARN_ENUM_CONVERSION": "YES",
+                "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
+                "CLANG_WARN_EMPTY_BODY": "YES",
+                "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
+                "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
+                "CLANG_WARN_COMMA": "YES",
+                "GCC_C_LANGUAGE_STANDARD": "gnu11",
+                "GCC_WARN_UNUSED_VARIABLE": "YES",
+                "CLANG_WARN_RANGE_LOOP_ANALYSIS": "YES",
+                "CLANG_ENABLE_MODULES": "YES",
+                "GCC_NO_COMMON_BLOCKS": "YES",
+                "CLANG_WARN_INT_CONVERSION": "YES",
+                "ALWAYS_SEARCH_USER_PATHS": "NO",
+                "CLANG_WARN_OBJC_ROOT_CLASS": "YES_ERROR",
+                "COPY_PHASE_STRIP": "NO",
+                "CLANG_WARN_CONSTANT_CONVERSION": "YES",
+                "MTL_ENABLE_DEBUG_INFO": "NO",
+                "SWIFT_OPTIMIZATION_LEVEL": "-O",
+                "CLANG_WARN_NON_LITERAL_NULL_CONVERSION": "YES",
+                "VALIDATE_PRODUCT": "YES",
+                "GCC_WARN_UNUSED_FUNCTION": "YES",
+                "CLANG_WARN_OBJC_LITERAL_CONVERSION": "YES",
+                "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
+                "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES"
+            },
+            "name": "Release"
+        },
+        "504EC3021FED79650016851F": {
+            "isa": "PBXResourcesBuildPhase",
+            "buildActionMask": "2147483647",
+            "files": [
+                "504EC3121FED79650016851F",
+                "50B271D11FEDC1A000F3C39B",
+                "504EC30F1FED79650016851F",
+                "50379B232058CBB4000EE86E",
+                "504EC30D1FED79650016851F",
+                "2FAD9763203C412B000D30F8",
+                "AA000001FFFF000100000001"
+            ],
+            "runOnlyForDeploymentPostprocessing": "0"
+        },
+        "50379B232058CBB4000EE86E": {
+            "isa": "PBXBuildFile",
+            "fileRef": "50379B222058CBB4000EE86E"
+        },
+        "504EC3131FED79650016851F": {
+            "path": "Info.plist",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "text.plist.xml",
+            "sourceTree": "<group>"
+        },
+        "504EC3001FED79650016851F": {
+            "isa": "PBXSourcesBuildPhase",
+            "buildActionMask": "2147483647",
+            "files": [
+                "E61F77A22FA884800059D152",
+                "504EC3081FED79650016851F"
+            ],
+            "runOnlyForDeploymentPostprocessing": "0"
+        },
+        "D4C12C0A2AAA248700AAC8A2": {
+            "isa": "XCLocalSwiftPackageReference",
+            "relativePath": "CapApp-SPM"
+        },
+        "50B271D11FEDC1A000F3C39B": {
+            "isa": "PBXBuildFile",
+            "fileRef": "50B271D01FEDC1A000F3C39B"
+        },
+        "504EC3111FED79650016851F": {
+            "path": "Base.lproj/LaunchScreen.storyboard",
+            "isa": "PBXFileReference",
+            "name": "Base",
+            "lastKnownFileType": "file.storyboard",
+            "sourceTree": "<group>"
+        },
+        "E61F77A22FA884800059D152": {
+            "isa": "PBXBuildFile",
+            "fileRef": "E61F77A12FA884800059D152"
+        },
+        "504EC3121FED79650016851F": {
+            "isa": "PBXBuildFile",
+            "fileRef": "504EC3101FED79650016851F"
+        },
+        "504EC2FC1FED79650016851F": {
+            "projectReferences": [
+                {
+                    "ProjectRef": "E61F8AE02FA87ECA0059D152",
+                    "ProductGroup": "E6460FC22FA88C750035589F"
+                },
+                {
+                    "ProjectRef": "E61FE88F2FA87ECA0059D152",
+                    "ProductGroup": "E6460FC42FA88C750035589F"
+                }
+            ],
+            "buildConfigurationList": "504EC2FF1FED79650016851F",
+            "packageReferences": [
+                "D4C12C0A2AAA248700AAC8A2"
+            ],
+            "targets": [
+                "504EC3031FED79650016851F"
+            ],
+            "developmentRegion": "en",
+            "knownRegions": [
+                "en",
+                "Base"
+            ],
+            "isa": "PBXProject",
+            "compatibilityVersion": "Xcode 8.0",
+            "productRefGroup": "504EC3051FED79650016851F",
+            "projectDirPath": "",
+            "attributes": {
+                "LastSwiftUpdateCheck": "0920",
+                "LastUpgradeCheck": "0920",
+                "TargetAttributes": {
+                    "504EC3031FED79650016851F": {
+                        "LastSwiftMigration": "1100",
+                        "ProvisioningStyle": "Automatic",
+                        "CreatedOnToolsVersion": "9.2"
+                    }
+                }
+            },
+            "hasScannedForEncodings": "0",
+            "mainGroup": "504EC2FB1FED79650016851F",
+            "projectRoot": ""
+        },
+        "AA000001FFFF000100000002": {
+            "path": "GoogleService-Info.plist",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "text.plist.xml",
+            "sourceTree": "<group>"
+        },
+        "50B271D01FEDC1A000F3C39B": {
+            "path": "public",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "folder",
+            "sourceTree": "<group>"
+        },
+        "504EC3101FED79650016851F": {
+            "isa": "PBXVariantGroup",
+            "name": "LaunchScreen.storyboard",
+            "children": [
+                "504EC3111FED79650016851F"
+            ],
+            "sourceTree": "<group>"
+        },
+        "504EC2FF1FED79650016851F": {
+            "isa": "XCConfigurationList",
+            "defaultConfigurationIsVisible": "0",
+            "defaultConfigurationName": "Release",
+            "buildConfigurations": [
+                "504EC3141FED79650016851F",
+                "504EC3151FED79650016851F"
+            ]
+        },
+        "E61F77A12FA884800059D152": {
+            "path": "TikTokEvents.swift",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "sourcecode.swift",
+            "sourceTree": "<group>"
+        },
+        "504EC2FB1FED79650016851F": {
+            "isa": "PBXGroup",
+            "sourceTree": "<group>",
+            "children": [
+                "E61F77A12FA884800059D152",
+                "958DCC722DB07C7200EA8C5F",
+                "504EC3061FED79650016851F",
+                "E61F3D872FA87EC50059D152",
+                "504EC3051FED79650016851F"
+            ]
+        },
+        "504EC30E1FED79650016851F": {
+            "path": "Assets.xcassets",
+            "isa": "PBXFileReference",
+            "lastKnownFileType": "folder.assetcatalog",
+            "sourceTree": "<group>"
+        },
+        "E61F77A02FA87F110059D152": {
+            "buildActionMask": "2147483647",
+            "dstSubfolderSpec": "10",
+            "isa": "PBXCopyFilesBuildPhase",
+            "runOnlyForDeploymentPostprocessing": "0",
+            "dstPath": "",
+            "files": [
+                "E61F779F2FA87F110059D152"
+            ],
+            "name": "Embed Frameworks"
+        },
+        "504EC30F1FED79650016851F": {
+            "isa": "PBXBuildFile",
+            "fileRef": "504EC30E1FED79650016851F"
+        },
+        "504EC30D1FED79650016851F": {
+            "isa": "PBXBuildFile",
+            "fileRef": "504EC30B1FED79650016851F"
+        },
+        "E61F779F2FA87F110059D152": {
+            "isa": "PBXBuildFile",
+            "fileRef": "E61F8ADE2FA87ECA0059D152",
+            "settings": {
+                "ATTRIBUTES": [
+                    "CodeSignOnCopy",
+                    "RemoveHeadersOnCopy"
+                ]
+            }
+        },
+        "504EC30B1FED79650016851F": {
+            "isa": "PBXVariantGroup",
+            "name": "Main.storyboard",
+            "children": [
+                "504EC30C1FED79650016851F"
+            ],
+            "sourceTree": "<group>"
+        },
+        "504EC30C1FED79650016851F": {
+            "path": "Base.lproj/Main.storyboard",
+            "isa": "PBXFileReference",
+            "name": "Base",
+            "lastKnownFileType": "file.storyboard",
+            "sourceTree": "<group>"
+        },
+        "E61F779E2FA87F110059D152": {
+            "isa": "PBXBuildFile",
+            "fileRef": "E61F8ADE2FA87ECA0059D152"
+        },
+        "AA000001FFFF000100000001": {
+            "isa": "PBXBuildFile",
+            "fileRef": "AA000001FFFF000100000002"
+        },
+        "504EC3081FED79650016851F": {
+            "isa": "PBXBuildFile",
+            "fileRef": "504EC3071FED79650016851F"
+        },
+        "958DCC722DB07C7200EA8C5F": {
+            "path": "../debug.xcconfig",
+            "isa": "PBXFileReference",
+            "name": "debug.xcconfig",
+            "lastKnownFileType": "text.xcconfig",
+            "sourceTree": "SOURCE_ROOT"
+        },
+        "504EC3061FED79650016851F": {
+            "path": "App",
+            "isa": "PBXGroup",
+            "children": [
+                "50379B222058CBB4000EE86E",
+                "504EC3071FED79650016851F",
+                "504EC30B1FED79650016851F",
+                "504EC30E1FED79650016851F",
+                "504EC3101FED79650016851F",
+                "504EC3131FED79650016851F",
+                "2FAD9762203C412B000D30F8",
+                "50B271D01FEDC1A000F3C39B",
+                "AA000001FFFF000100000002"
+            ],
+            "sourceTree": "<group>"
+        },
+        "504EC3041FED79650016851F": {
+            "path": "App.app",
+            "isa": "PBXFileReference",
+            "includeInIndex": "0",
+            "explicitFileType": "wrapper.application",
+            "sourceTree": "BUILT_PRODUCTS_DIR"
+        }
+    },
+    "rootObject": "504EC2FC1FED79650016851F"
+}

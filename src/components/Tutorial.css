@@ -1,0 +1,184 @@
+/* Tutorial Overlay — First-Time Reverse Round */
+
+.tutorial-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    animation: tutorialFadeIn 0.4s ease-out;
+}
+
+@keyframes tutorialFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.tutorial-card {
+    background: linear-gradient(145deg, rgba(30, 30, 45, 0.95), rgba(20, 20, 35, 0.98));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 32px 24px;
+    max-width: 340px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: tutorialSlideUp 0.5s ease-out;
+}
+
+@keyframes tutorialSlideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.tutorial-step-indicator {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.tutorial-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.tutorial-dot.active {
+    background: #E8A94E;
+    box-shadow: 0 0 8px rgba(232, 169, 78, 0.5);
+    width: 20px;
+    border-radius: 4px;
+}
+
+.tutorial-dot.done {
+    background: #5BC49E;
+}
+
+.tutorial-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    animation: tutorialPulse 2s ease-in-out infinite;
+}
+
+@keyframes tutorialPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.tutorial-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 12px;
+    letter-spacing: 0.5px;
+}
+
+.tutorial-desc {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+    margin: 0 0 8px;
+}
+
+.tutorial-highlight {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(232, 93, 74, 0.15);
+    border: 1px solid rgba(232, 93, 74, 0.3);
+    color: #e85d4a;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.tutorial-highlight.correct {
+    background: rgba(91, 196, 158, 0.15);
+    border-color: rgba(91, 196, 158, 0.3);
+    color: #5BC49E;
+}
+
+.tutorial-visual {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 16px 0;
+}
+
+.tutorial-color-card {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: transform 0.3s;
+}
+
+.tutorial-color-card.target {
+    border: 2px solid #e85d4a;
+    animation: tutorialShake 1.5s ease-in-out infinite;
+}
+
+.tutorial-color-card.safe {
+    border: 2px solid #5BC49E;
+    animation: tutorialGlow 1.5s ease-in-out infinite;
+}
+
+@keyframes tutorialShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    75% { transform: translateX(3px); }
+}
+
+@keyframes tutorialGlow {
+    0%, 100% { box-shadow: 0 0 0 rgba(91, 196, 158, 0); }
+    50% { box-shadow: 0 0 12px rgba(91, 196, 158, 0.4); }
+}
+
+.tutorial-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.tutorial-btn {
+    padding: 14px 24px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tutorial-btn.next {
+    background: linear-gradient(135deg, #E8A94E, #D4923A);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(232, 169, 78, 0.3);
+}
+
+.tutorial-btn.next:active {
+    transform: scale(0.97);
+}
+
+.tutorial-btn.got-it {
+    background: linear-gradient(135deg, #5BC49E, #4AAE8B);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(91, 196, 158, 0.3);
+}
+
+.tutorial-btn.got-it:active {
+    transform: scale(0.97);
+}

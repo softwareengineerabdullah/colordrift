@@ -1,0 +1,185 @@
+/* Color Drift - Lucky Wheel Styles */
+
+.wheel-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    animation: wheelFadeIn 250ms ease-out;
+    padding: 16px;
+}
+
+@keyframes wheelFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.wheel-card {
+    background: linear-gradient(145deg, hsl(260, 15%, 14%), hsl(240, 12%, 10%));
+    border: 1px solid rgba(232, 169, 78, 0.2);
+    border-radius: 24px;
+    padding: 24px 20px;
+    max-width: 340px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6), 0 0 60px rgba(232, 169, 78, 0.06);
+    animation: wheelCardPop 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes wheelCardPop {
+    0% { opacity: 0; transform: scale(0.7) translateY(30px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.wheel-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255,255,255,0.06);
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wheel-title {
+    color: #E8A94E;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wheel-spins-left {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+/* Wheel Container */
+.wheel-container {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin: 8px 0;
+}
+
+.wheel-pointer {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.8rem;
+    color: #fff;
+    z-index: 5;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.wheel-disc {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    border: 4px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 20px rgba(232, 169, 78, 0.2), inset 0 0 30px rgba(0,0,0,0.3);
+}
+
+.wheel-slice {
+    position: absolute;
+    width: 50%;
+    height: 50%;
+    top: 0;
+    right: 0;
+    transform-origin: 0% 100%;
+}
+
+.wheel-slice-label {
+    position: absolute;
+    font-size: 1.4rem;
+    top: 16px;
+    left: 8px;
+    display: block;
+}
+
+/* Result */
+.wheel-result {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px;
+    animation: resultPop 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.wheel-result.win {
+    background: rgba(91, 196, 158, 0.12);
+    border: 1px solid rgba(91, 196, 158, 0.25);
+}
+
+.wheel-result.nothing {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wheel-result-emoji {
+    font-size: 1.4rem;
+}
+
+.wheel-result-text {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+@keyframes resultPop {
+    0% { opacity: 0; transform: scale(0.6); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* Spin Button */
+.wheel-spin-btn {
+    width: 100%;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, #E8A94E, #E8655A);
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 120ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    -webkit-tap-highlight-color: transparent;
+    box-shadow: 0 3px 12px rgba(232, 169, 78, 0.35);
+}
+
+.wheel-spin-btn:active {
+    transform: scale(0.97);
+}
+
+.wheel-spin-btn.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}

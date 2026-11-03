@@ -1,0 +1,105 @@
+/* Color Drift - TargetDisplay Styles */
+
+.target-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    animation: targetAppear 250ms ease-out;
+}
+
+.target-display.reverse {
+    animation: targetAppearReverse 300ms ease-out;
+}
+
+.reverse-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    background: rgba(220, 80, 60, 0.2);
+    border: 1px solid rgba(220, 80, 60, 0.35);
+    border-radius: 20px;
+    animation: reversePulse 1.5s ease-in-out infinite;
+}
+
+.reverse-icon {
+    font-size: 0.9rem;
+}
+
+.reverse-text {
+    color: #e85d4a;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.target-instruction {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.target-color-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 200ms ease;
+}
+
+.target-display.reverse .target-color-preview {
+    border: 2px solid rgba(220, 80, 60, 0.5);
+}
+
+.target-label {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes targetAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes targetAppearReverse {
+    0% {
+        opacity: 0;
+        transform: scale(0.9) rotate(-2deg);
+    }
+
+    50% {
+        transform: scale(1.03) rotate(1deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes reversePulse {
+
+    0%,
+    100% {
+        opacity: 0.8;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}

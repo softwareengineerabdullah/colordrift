@@ -1,0 +1,340 @@
+/* Color Drift — Splash Screen Styles (Premium Cinematic v2.0) */
+
+/* ═══ Base Container ═══ */
+.splash-screen {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #050508;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 400ms cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+/* Phase transitions */
+.splash-screen.phase-1,
+.splash-screen.phase-2,
+.splash-screen.phase-3,
+.splash-screen.phase-4 {
+    opacity: 1;
+}
+
+.splash-screen.phase-5 {
+    opacity: 0;
+    transition: opacity 400ms ease-in;
+}
+
+/* ═══ Background Glow ═══ */
+.splash-bg-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle,
+        rgba(91, 196, 158, 0.08) 0%,
+        rgba(155, 126, 216, 0.05) 40%,
+        transparent 70%
+    );
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 1200ms ease-out, transform 1500ms cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.phase-2 .splash-bg-glow,
+.phase-3 .splash-bg-glow,
+.phase-4 .splash-bg-glow {
+    opacity: 1;
+    transform: scale(2.5);
+}
+
+/* ═══ Floating Particles ═══ */
+.splash-particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.splash-particle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0;
+    filter: blur(1px);
+}
+
+.phase-1 .splash-particle,
+.phase-2 .splash-particle,
+.phase-3 .splash-particle,
+.phase-4 .splash-particle {
+    animation: particleRise var(--duration, 1500ms) ease-out forwards;
+    animation-delay: var(--delay, 0ms);
+}
+
+@keyframes particleRise {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.3);
+    }
+    20% {
+        opacity: 0.8;
+    }
+    80% {
+        opacity: 0.4;
+        transform: translateY(-60vh) scale(0.8);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-80vh) scale(0.2);
+    }
+}
+
+/* Use the inline style delays/durations */
+.splash-particle {
+    animation-delay: inherit;
+    animation-duration: inherit;
+}
+
+/* ═══ Content Wrapper ═══ */
+.splash-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    z-index: 10;
+    position: relative;
+}
+
+/* ═══ Ring Wrapper ═══ */
+.splash-ring-wrapper {
+    transform: scale(0.3) rotate(-180deg);
+    opacity: 0;
+    transition: transform 1000ms cubic-bezier(0.34, 1.56, 0.64, 1),
+                opacity 500ms ease-out;
+    filter: drop-shadow(0 0 0 transparent);
+}
+
+.phase-2 .splash-ring-wrapper,
+.phase-3 .splash-ring-wrapper,
+.phase-4 .splash-ring-wrapper {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+}
+
+/* Ring segments — staggered draw-in with spring */
+.ring-seg {
+    opacity: 0;
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    transition: opacity 300ms ease-out,
+                stroke-dashoffset 700ms cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.phase-2 .seg-1, .phase-3 .seg-1, .phase-4 .seg-1 {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transition-delay: 0ms;
+}
+
+.phase-2 .seg-2, .phase-3 .seg-2, .phase-4 .seg-2 {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transition-delay: 80ms;
+}
+
+.phase-2 .seg-3, .phase-3 .seg-3, .phase-4 .seg-3 {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transition-delay: 160ms;
+}
+
+.phase-2 .seg-4, .phase-3 .seg-4, .phase-4 .seg-4 {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transition-delay: 240ms;
+}
+
+.phase-2 .seg-5, .phase-3 .seg-5, .phase-4 .seg-5 {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transition-delay: 320ms;
+}
+
+/* Ring outer guide */
+.ring-outer {
+    opacity: 0;
+    transition: opacity 800ms ease-out 200ms;
+}
+
+.phase-2 .ring-outer,
+.phase-3 .ring-outer,
+.phase-4 .ring-outer {
+    opacity: 1;
+}
+
+/* Center orb — scale in with bounce */
+.ring-center {
+    opacity: 0;
+    transform-origin: center;
+    transform: scale(0);
+    transition: opacity 300ms ease-out 500ms,
+                transform 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 500ms;
+}
+
+.phase-2 .ring-center,
+.phase-3 .ring-center,
+.phase-4 .ring-center {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ═══ Ring Glow Pulse ═══ */
+.phase-2 .splash-ring-svg,
+.phase-3 .splash-ring-svg,
+.phase-4 .splash-ring-svg {
+    filter:
+        drop-shadow(0 0 20px rgba(155, 89, 182, 0.25))
+        drop-shadow(0 0 20px rgba(52, 152, 219, 0.2))
+        drop-shadow(0 0 15px rgba(91, 196, 158, 0.15));
+    animation: ringGlow 2s ease-in-out infinite;
+}
+
+@keyframes ringGlow {
+    0%, 100% {
+        filter:
+            drop-shadow(0 0 12px rgba(155, 89, 182, 0.15))
+            drop-shadow(0 0 12px rgba(52, 152, 219, 0.15))
+            drop-shadow(0 0 8px rgba(91, 196, 158, 0.1));
+    }
+    50% {
+        filter:
+            drop-shadow(0 0 30px rgba(155, 89, 182, 0.4))
+            drop-shadow(0 0 25px rgba(52, 152, 219, 0.3))
+            drop-shadow(0 0 20px rgba(91, 196, 158, 0.25))
+            drop-shadow(0 0 40px rgba(232, 169, 78, 0.15));
+    }
+}
+
+/* ═══ Title — Slam In ═══ */
+.splash-title {
+    display: flex;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+    transition: opacity 300ms ease-out, transform 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.phase-3 .splash-title,
+.phase-4 .splash-title {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.splash-title-color {
+    color: rgba(255, 255, 255, 0.95);
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 2.6rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.15), 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.splash-title-drift {
+    color: #5BC49E;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 2.6rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-shadow:
+        0 0 30px rgba(91, 196, 158, 0.4),
+        0 0 60px rgba(91, 196, 158, 0.2),
+        0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* ═══ Tagline ═══ */
+.splash-tagline {
+    color: rgba(255, 255, 255, 0.25);
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 400ms ease-out 200ms, transform 400ms ease-out 200ms;
+}
+
+.phase-3 .splash-tagline,
+.phase-4 .splash-tagline {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ═══ Subtitle — Tolak Studio ═══ */
+.splash-subtitle {
+    color: rgba(255, 255, 255, 0.15);
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0;
+    transition: opacity 500ms ease-out 300ms;
+}
+
+.phase-3 .splash-subtitle,
+.phase-4 .splash-subtitle {
+    opacity: 1;
+}
+
+/* ═══ Bottom Loader Bar ═══ */
+.splash-loader {
+    position: absolute;
+    bottom: 60px;
+    width: 120px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 3px;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 400ms ease-out;
+    z-index: 10;
+}
+
+.phase-1 .splash-loader,
+.phase-2 .splash-loader,
+.phase-3 .splash-loader {
+    opacity: 1;
+}
+
+.phase-4 .splash-loader,
+.phase-5 .splash-loader {
+    opacity: 0;
+}
+
+.splash-loader-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #5BC49E, #4A90D9, #9B7ED8);
+    border-radius: 3px;
+    animation: loaderFill 2800ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    animation-delay: 200ms;
+}
+
+@keyframes loaderFill {
+    0% { width: 0%; }
+    30% { width: 35%; }
+    60% { width: 70%; }
+    85% { width: 90%; }
+    100% { width: 100%; }
+}
+
+/* ═══ Safe area ═══ */
+@supports (padding: env(safe-area-inset-top)) {
+    .splash-screen {
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}

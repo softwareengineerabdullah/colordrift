@@ -1,0 +1,114 @@
+/* Color Drift - ColorCard Styles */
+
+.color-card {
+  position: relative;
+  border: none;
+  border-radius: 16px;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 120ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 120ms ease;
+  animation: cardAppear 300ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+  overflow: hidden;
+}
+
+.color-card .card-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+/* Press state */
+.color-card:active {
+  transform: scale(0.97);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Release bounce */
+.color-card:not(:active) {
+  transform: scale(1);
+}
+
+/* Correct feedback */
+.color-card.correct {
+  animation: correctFlash 120ms ease-out;
+  box-shadow: 0 0 14px 3px rgba(255, 255, 255, 0.12);
+}
+
+/* Wrong feedback */
+.color-card.wrong {
+  animation: wrongShake 180ms ease-out;
+}
+
+/* Disabled state */
+.color-card:disabled {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Appear animation */
+@keyframes cardAppear {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(12px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Correct flash — premium 0.97→1.03→1 pulse, 120ms */
+@keyframes correctFlash {
+  0% {
+    transform: scale(0.97);
+  }
+
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 14px 3px rgba(255, 255, 255, 0.12);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Wrong shake — 6px, 180ms, controlled */
+@keyframes wrongShake {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-6px);
+  }
+
+  40% {
+    transform: translateX(6px);
+  }
+
+  60% {
+    transform: translateX(-3px);
+  }
+
+  80% {
+    transform: translateX(3px);
+  }
+}
